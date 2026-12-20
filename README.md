@@ -19,6 +19,12 @@ Análisis de 600 ventas de e-commerce del año 2024, con Python, pandas y Plotly
 - Tres productos están en riesgo real de quiebre de stock: Botella térmica deportiva, Zapatillas urbanas y Audífonos inalámbricos.
 - El ingreso mensual varió entre 9,190.90 (abril) y 20,466.58 (mayo), con una caída fuerte en abril y un crecimiento sostenido de agosto a diciembre.
 
+## Gráficos
+
+![Ingreso total por canal](imagenes/ingreso_por_canal.png)
+
+![Evolución mensual](imagenes/evolucion_mensual.png)
+
 ## Limitaciones
 
 - El dataset cubre solo 2024, por lo que no confirma si la caída de abril o el crecimiento de agosto a diciembre se repiten en otros períodos.
